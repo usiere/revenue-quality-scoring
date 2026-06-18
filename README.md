@@ -9,6 +9,15 @@ The pipeline is built as small, individually testable pure functions, with the
 endpoint as a thin orchestrator. All tunable thresholds and weights are
 constants in `app/config.py`, each with a justification comment.
 
+## Dataset
+
+The bank-statement CSV is not committed to this repository because it contains
+borrower financial data. To run the service and the end-to-end test, create a
+`data/` folder in the project root and place the provided
+`variant_D_dataset_hawk_tech.csv` inside it:
+
+    data/variant_D_dataset_hawk_tech.csv
+
 ## Run
 
 ```
